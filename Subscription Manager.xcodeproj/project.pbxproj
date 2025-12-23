@@ -1,0 +1,801 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		3D7ED6242EE7FF12007021B3 /* prompt.md in Resources */ = {isa = PBXBuildFile; fileRef = 3D7ED6232EE7FEFB007021B3 /* prompt.md */; };
+		3DE035C42EF6D3A5008EFE45 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3DE035C32EF6D3A5008EFE45 /* WidgetKit.framework */; };
+		3DE035C62EF6D3A5008EFE45 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3DE035C52EF6D3A5008EFE45 /* SwiftUI.framework */; };
+		3DE035D32EF6D3A6008EFE45 /* SubscriptionWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 3DE035C12EF6D3A5008EFE45 /* SubscriptionWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		3D7ED6062EE7FE5E007021B3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3D7ED5ED2EE7FE5D007021B3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3D7ED5F42EE7FE5D007021B3;
+			remoteInfo = "Subscription Manager";
+		};
+		3D7ED6102EE7FE5E007021B3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3D7ED5ED2EE7FE5D007021B3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3D7ED5F42EE7FE5D007021B3;
+			remoteInfo = "Subscription Manager";
+		};
+		3DE035D12EF6D3A6008EFE45 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3D7ED5ED2EE7FE5D007021B3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3DE035C02EF6D3A5008EFE45;
+			remoteInfo = SubscriptionWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		3DE035D82EF6D3A6008EFE45 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				3DE035D32EF6D3A6008EFE45 /* SubscriptionWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		3D7ED5F52EE7FE5D007021B3 /* Subscription Manager.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Subscription Manager.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		3D7ED6052EE7FE5E007021B3 /* Subscription ManagerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Subscription ManagerTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		3D7ED60F2EE7FE5E007021B3 /* Subscription ManagerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Subscription ManagerUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		3D7ED6232EE7FEFB007021B3 /* prompt.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = prompt.md; sourceTree = "<group>"; };
+		3DAC29062EF70A3A008F9E1F /* SubscriptionWidgetExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SubscriptionWidgetExtension.entitlements; sourceTree = "<group>"; };
+		3DE035C12EF6D3A5008EFE45 /* SubscriptionWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = SubscriptionWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		3DE035C32EF6D3A5008EFE45 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		3DE035C52EF6D3A5008EFE45 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		3D7ED6172EE7FE5E007021B3 /* Exceptions for "Subscription Manager" folder in "Subscription Manager" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 3D7ED5F42EE7FE5D007021B3 /* Subscription Manager */;
+		};
+		3DE035D72EF6D3A6008EFE45 /* Exceptions for "SubscriptionWidget" folder in "SubscriptionWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 3DE035C02EF6D3A5008EFE45 /* SubscriptionWidgetExtension */;
+		};
+		3DE035DD2EF6DA1E008EFE45 /* Exceptions for "Subscription Manager" folder in "SubscriptionWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"Helpers/Color+Extension.swift",
+				Helpers/SharedModelContainer.swift,
+				Models/SubscriptionModels.swift,
+			);
+			target = 3DE035C02EF6D3A5008EFE45 /* SubscriptionWidgetExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		3D7ED5F72EE7FE5D007021B3 /* Subscription Manager */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				3D7ED6172EE7FE5E007021B3 /* Exceptions for "Subscription Manager" folder in "Subscription Manager" target */,
+				3DE035DD2EF6DA1E008EFE45 /* Exceptions for "Subscription Manager" folder in "SubscriptionWidgetExtension" target */,
+			);
+			path = "Subscription Manager";
+			sourceTree = "<group>";
+		};
+		3D7ED6082EE7FE5E007021B3 /* Subscription ManagerTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Subscription ManagerTests";
+			sourceTree = "<group>";
+		};
+		3D7ED6122EE7FE5E007021B3 /* Subscription ManagerUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Subscription ManagerUITests";
+			sourceTree = "<group>";
+		};
+		3DE035C72EF6D3A5008EFE45 /* SubscriptionWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				3DE035D72EF6D3A6008EFE45 /* Exceptions for "SubscriptionWidget" folder in "SubscriptionWidgetExtension" target */,
+			);
+			path = SubscriptionWidget;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3D7ED5F22EE7FE5D007021B3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3D7ED6022EE7FE5E007021B3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3D7ED60C2EE7FE5E007021B3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3DE035BE2EF6D3A5008EFE45 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3DE035C62EF6D3A5008EFE45 /* SwiftUI.framework in Frameworks */,
+				3DE035C42EF6D3A5008EFE45 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3D7ED5EC2EE7FE5D007021B3 = {
+			isa = PBXGroup;
+			children = (
+				3DAC29062EF70A3A008F9E1F /* SubscriptionWidgetExtension.entitlements */,
+				3D7ED6232EE7FEFB007021B3 /* prompt.md */,
+				3D7ED5F72EE7FE5D007021B3 /* Subscription Manager */,
+				3D7ED6082EE7FE5E007021B3 /* Subscription ManagerTests */,
+				3D7ED6122EE7FE5E007021B3 /* Subscription ManagerUITests */,
+				3DE035C72EF6D3A5008EFE45 /* SubscriptionWidget */,
+				3DE035C22EF6D3A5008EFE45 /* Frameworks */,
+				3D7ED5F62EE7FE5D007021B3 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		3D7ED5F62EE7FE5D007021B3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3D7ED5F52EE7FE5D007021B3 /* Subscription Manager.app */,
+				3D7ED6052EE7FE5E007021B3 /* Subscription ManagerTests.xctest */,
+				3D7ED60F2EE7FE5E007021B3 /* Subscription ManagerUITests.xctest */,
+				3DE035C12EF6D3A5008EFE45 /* SubscriptionWidgetExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		3DE035C22EF6D3A5008EFE45 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				3DE035C32EF6D3A5008EFE45 /* WidgetKit.framework */,
+				3DE035C52EF6D3A5008EFE45 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3D7ED5F42EE7FE5D007021B3 /* Subscription Manager */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3D7ED6182EE7FE5E007021B3 /* Build configuration list for PBXNativeTarget "Subscription Manager" */;
+			buildPhases = (
+				3D7ED5F12EE7FE5D007021B3 /* Sources */,
+				3D7ED5F22EE7FE5D007021B3 /* Frameworks */,
+				3D7ED5F32EE7FE5D007021B3 /* Resources */,
+				3DE035D82EF6D3A6008EFE45 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3DE035D22EF6D3A6008EFE45 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				3D7ED5F72EE7FE5D007021B3 /* Subscription Manager */,
+			);
+			name = "Subscription Manager";
+			packageProductDependencies = (
+			);
+			productName = "Subscription Manager";
+			productReference = 3D7ED5F52EE7FE5D007021B3 /* Subscription Manager.app */;
+			productType = "com.apple.product-type.application";
+		};
+		3D7ED6042EE7FE5E007021B3 /* Subscription ManagerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3D7ED61D2EE7FE5E007021B3 /* Build configuration list for PBXNativeTarget "Subscription ManagerTests" */;
+			buildPhases = (
+				3D7ED6012EE7FE5E007021B3 /* Sources */,
+				3D7ED6022EE7FE5E007021B3 /* Frameworks */,
+				3D7ED6032EE7FE5E007021B3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3D7ED6072EE7FE5E007021B3 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				3D7ED6082EE7FE5E007021B3 /* Subscription ManagerTests */,
+			);
+			name = "Subscription ManagerTests";
+			packageProductDependencies = (
+			);
+			productName = "Subscription ManagerTests";
+			productReference = 3D7ED6052EE7FE5E007021B3 /* Subscription ManagerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		3D7ED60E2EE7FE5E007021B3 /* Subscription ManagerUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3D7ED6202EE7FE5E007021B3 /* Build configuration list for PBXNativeTarget "Subscription ManagerUITests" */;
+			buildPhases = (
+				3D7ED60B2EE7FE5E007021B3 /* Sources */,
+				3D7ED60C2EE7FE5E007021B3 /* Frameworks */,
+				3D7ED60D2EE7FE5E007021B3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3D7ED6112EE7FE5E007021B3 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				3D7ED6122EE7FE5E007021B3 /* Subscription ManagerUITests */,
+			);
+			name = "Subscription ManagerUITests";
+			packageProductDependencies = (
+			);
+			productName = "Subscription ManagerUITests";
+			productReference = 3D7ED60F2EE7FE5E007021B3 /* Subscription ManagerUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		3DE035C02EF6D3A5008EFE45 /* SubscriptionWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3DE035D42EF6D3A6008EFE45 /* Build configuration list for PBXNativeTarget "SubscriptionWidgetExtension" */;
+			buildPhases = (
+				3DE035BD2EF6D3A5008EFE45 /* Sources */,
+				3DE035BE2EF6D3A5008EFE45 /* Frameworks */,
+				3DE035BF2EF6D3A5008EFE45 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				3DE035C72EF6D3A5008EFE45 /* SubscriptionWidget */,
+			);
+			name = SubscriptionWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = SubscriptionWidgetExtension;
+			productReference = 3DE035C12EF6D3A5008EFE45 /* SubscriptionWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3D7ED5ED2EE7FE5D007021B3 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					3D7ED5F42EE7FE5D007021B3 = {
+						CreatedOnToolsVersion = 26.0;
+					};
+					3D7ED6042EE7FE5E007021B3 = {
+						CreatedOnToolsVersion = 26.0;
+						TestTargetID = 3D7ED5F42EE7FE5D007021B3;
+					};
+					3D7ED60E2EE7FE5E007021B3 = {
+						CreatedOnToolsVersion = 26.0;
+						TestTargetID = 3D7ED5F42EE7FE5D007021B3;
+					};
+					3DE035C02EF6D3A5008EFE45 = {
+						CreatedOnToolsVersion = 26.0;
+					};
+				};
+			};
+			buildConfigurationList = 3D7ED5F02EE7FE5D007021B3 /* Build configuration list for PBXProject "Subscription Manager" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 3D7ED5EC2EE7FE5D007021B3;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 3D7ED5F62EE7FE5D007021B3 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3D7ED5F42EE7FE5D007021B3 /* Subscription Manager */,
+				3D7ED6042EE7FE5E007021B3 /* Subscription ManagerTests */,
+				3D7ED60E2EE7FE5E007021B3 /* Subscription ManagerUITests */,
+				3DE035C02EF6D3A5008EFE45 /* SubscriptionWidgetExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3D7ED5F32EE7FE5D007021B3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3D7ED6242EE7FF12007021B3 /* prompt.md in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3D7ED6032EE7FE5E007021B3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3D7ED60D2EE7FE5E007021B3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3DE035BF2EF6D3A5008EFE45 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3D7ED5F12EE7FE5D007021B3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3D7ED6012EE7FE5E007021B3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3D7ED60B2EE7FE5E007021B3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3DE035BD2EF6D3A5008EFE45 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3D7ED6072EE7FE5E007021B3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3D7ED5F42EE7FE5D007021B3 /* Subscription Manager */;
+			targetProxy = 3D7ED6062EE7FE5E007021B3 /* PBXContainerItemProxy */;
+		};
+		3D7ED6112EE7FE5E007021B3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3D7ED5F42EE7FE5D007021B3 /* Subscription Manager */;
+			targetProxy = 3D7ED6102EE7FE5E007021B3 /* PBXContainerItemProxy */;
+		};
+		3DE035D22EF6D3A6008EFE45 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3DE035C02EF6D3A5008EFE45 /* SubscriptionWidgetExtension */;
+			targetProxy = 3DE035D12EF6D3A6008EFE45 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		3D7ED6192EE7FE5E007021B3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 77GUV2264S;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Subscription Manager/Info.plist";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportsDocumentBrowser = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Yueh.Subscription-Manager";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		3D7ED61A2EE7FE5E007021B3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Subscription Manager/Subscription ManagerRelease.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 77GUV2264S;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Subscription Manager/Info.plist";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportsDocumentBrowser = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Yueh.Subscription-Manager";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		3D7ED61B2EE7FE5E007021B3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 77GUV2264S;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		3D7ED61C2EE7FE5E007021B3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 77GUV2264S;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		3D7ED61E2EE7FE5E007021B3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 77GUV2264S;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Yueh.Subscription-ManagerTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Subscription Manager.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Subscription Manager";
+			};
+			name = Debug;
+		};
+		3D7ED61F2EE7FE5E007021B3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 77GUV2264S;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Yueh.Subscription-ManagerTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Subscription Manager.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Subscription Manager";
+			};
+			name = Release;
+		};
+		3D7ED6212EE7FE5E007021B3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 77GUV2264S;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Yueh.Subscription-ManagerUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Subscription Manager";
+			};
+			name = Debug;
+		};
+		3D7ED6222EE7FE5E007021B3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 77GUV2264S;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Yueh.Subscription-ManagerUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Subscription Manager";
+			};
+			name = Release;
+		};
+		3DE035D52EF6D3A6008EFE45 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = SubscriptionWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 77GUV2264S;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SubscriptionWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = SubscriptionWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Yueh.Subscription-Manager.SubscriptionWidget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		3DE035D62EF6D3A6008EFE45 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = SubscriptionWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 77GUV2264S;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SubscriptionWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = SubscriptionWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Yueh.Subscription-Manager.SubscriptionWidget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3D7ED5F02EE7FE5D007021B3 /* Build configuration list for PBXProject "Subscription Manager" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3D7ED61B2EE7FE5E007021B3 /* Debug */,
+				3D7ED61C2EE7FE5E007021B3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3D7ED6182EE7FE5E007021B3 /* Build configuration list for PBXNativeTarget "Subscription Manager" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3D7ED6192EE7FE5E007021B3 /* Debug */,
+				3D7ED61A2EE7FE5E007021B3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3D7ED61D2EE7FE5E007021B3 /* Build configuration list for PBXNativeTarget "Subscription ManagerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3D7ED61E2EE7FE5E007021B3 /* Debug */,
+				3D7ED61F2EE7FE5E007021B3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3D7ED6202EE7FE5E007021B3 /* Build configuration list for PBXNativeTarget "Subscription ManagerUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3D7ED6212EE7FE5E007021B3 /* Debug */,
+				3D7ED6222EE7FE5E007021B3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3DE035D42EF6D3A6008EFE45 /* Build configuration list for PBXNativeTarget "SubscriptionWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3DE035D52EF6D3A6008EFE45 /* Debug */,
+				3DE035D62EF6D3A6008EFE45 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 3D7ED5ED2EE7FE5D007021B3 /* Project object */;
+}
